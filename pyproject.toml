@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lm-studio-fnol-claims-classifier"
+version = "0.1.0"
+description = "Privacy-first local LM Studio FNOL shorthand claim classifier into P&C reserving lines with severity triage"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Kai Teng (TurkeyKai)" }]
+
+[project.scripts]
+lm-studio-fnol-claims-classifier = "fnol_classifier.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
